@@ -1,0 +1,12 @@
+# VBA source must keep CRLF line endings to re-import cleanly into Excel
+*.bas text eol=crlf
+*.cls text eol=crlf
+*.frm text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary Office / VBA form files
+*.xlam binary
+*.xlsm binary
+*.xlsx binary
+*.frx  binary

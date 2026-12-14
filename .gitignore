@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Business data, not part of the add-ins
+packaging_weee_data_roi_file_addin/Schou pack data.xlsx
+
+# Office lock / temp files
+~$*
+*.tmp
